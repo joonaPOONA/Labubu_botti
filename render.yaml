@@ -1,0 +1,31 @@
+services:
+  - type: worker
+    name: labubu-stock-alert
+    env: docker
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PRODUCT_URL
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: CHECK_INTERVAL_SEC
+        sync: false
+      - key: ADD_TO_CART_SELECTOR
+        sync: false
+      - key: IN_STOCK_TEXT
+        sync: false
+      - key: OUT_OF_STOCK_TEXT
+        sync: false
+      - key: ALERT_COOLDOWN_SEC
+        sync: false
+      - key: HEALTH_PORT
+        sync: false
+      - key: DISCORD_WEBHOOK
+        sync: false
+      - key: SLACK_WEBHOOK
+        sync: false
+      - key: LOG_LEVEL
+        sync: false
